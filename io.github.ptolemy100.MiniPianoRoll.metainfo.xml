@@ -21,7 +21,7 @@
   <launchable type="desktop-id">io.github.ptolemy100.MiniPianoRoll.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/ptolemy100/mini-piano-roll/master/screenshots/main.png</image>
+      <image>https://raw.githubusercontent.com/ptolemy100/MiniPianoRoll/master/screenshots/main.png</image>
       <caption>Composing in the piano roll</caption>
     </screenshot>
   </screenshots>
@@ -31,9 +31,9 @@
     <keyword>piano roll</keyword>
     <keyword>chiptune</keyword>
   </keywords>
-  <url type="homepage">https://github.com/ptolemy100/mini-piano-roll</url>
-  <url type="bugtracker">https://github.com/ptolemy100/mini-piano-roll/issues</url>
-  <url type="vcs-browser">https://github.com/ptolemy100/mini-piano-roll</url>
+  <url type="homepage">https://github.com/ptolemy100/MiniPianoRoll</url>
+  <url type="bugtracker">https://github.com/ptolemy100/MiniPianoRoll/issues</url>
+  <url type="vcs-browser">https://github.com/ptolemy100/MiniPianoRoll</url>
   <content_rating type="oars-1.1"/>
   <releases>
     <release version="1.0.3" date="2026-12-20"/>

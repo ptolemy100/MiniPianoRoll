@@ -15,8 +15,6 @@ finish-args:
   - --filesystem=xdg-music
   - --filesystem=xdg-download
   - --filesystem=xdg-desktop
-  - --talk-name=org.freedesktop.portal.FileChooser
-  - --talk-name=org.freedesktop.portal.Documents
 
 modules:
   - name: portaudio
@@ -41,8 +39,9 @@ modules:
       - chmod +x /app/bin/mini-piano-roll
     sources:
       - type: git
-        url: https://github.com/ptolemy100/mini-piano-roll
+        url: https://github.com/ptolemy100/MiniPianoRoll
         tag: v1.0.3
+        commit: 1addc2181e4c4bb86a1b591244d5d1941aac2149
       - type: file
         path: io.github.ptolemy100.MiniPianoRoll.desktop
       - type: file
