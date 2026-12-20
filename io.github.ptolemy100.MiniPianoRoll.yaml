@@ -35,8 +35,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ptolemy100/MiniPianoRoll
-        tag: v1.0.3
-        commit: 1addc2181e4c4bb86a1b591244d5d1941aac2149
+        tag: v1.0.4
+        commit: acd1975af8e54dcc0de3f14e493d4c1458e41f2d
       - type: file
         path: io.github.ptolemy100.MiniPianoRoll.desktop
       - type: file
