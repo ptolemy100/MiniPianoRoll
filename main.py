@@ -19,7 +19,7 @@ import random
 # import numba
 import json
 
-SETTINGS_FILE = os.path.expanduser("~/.config/mini-piano-roll/settings.json")
+SETTINGS_FILE = os.path.join(os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config"), "mini-piano-roll", "settings.json")
 help_open = False
 input_blocked = False
 

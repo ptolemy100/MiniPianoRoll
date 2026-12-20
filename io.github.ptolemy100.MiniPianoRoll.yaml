@@ -10,11 +10,6 @@ finish-args:
   - --socket=wayland
   - --socket=pulseaudio
   - --device=dri
-  - --filesystem=home
-  - --filesystem=xdg-documents
-  - --filesystem=xdg-music
-  - --filesystem=xdg-download
-  - --filesystem=xdg-desktop
 
 modules:
   - name: portaudio
