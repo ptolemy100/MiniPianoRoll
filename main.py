@@ -2594,7 +2594,7 @@ while running:
                 hovered_tuning_item = None
 
         if event.type == pygame.MOUSEWHEEL:
-            if is_playing:  # Block scrolling during playback
+            if help_open or is_playing:  # No scrolling or zooming while help is open or playing
                 continue
 
             mods = pygame.key.get_mods()
